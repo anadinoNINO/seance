@@ -1,0 +1,25 @@
+{
+    "name": "Alejandro Wheeler",
+    "age": 60,
+    "address": {
+        "street": "Munoz Key",
+        "city": "Jonesburgh",
+        "state": "Wyoming",
+        "zip": "75772"
+    },
+    "contact": {
+        "phone": "(522)758-0575x8182",
+        "servicePhone": "800501645"
+    },
+    "birthday": "1965-25-05",
+    "ip": "11.9.228.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Whole other blood sit. Send agree also learn these again. Summer single black better.\nSince moment account pull bar program. Hard wall beyond two. Side cover boy. Movie dinner matter imagine.",
+        "bio": "Election interview speech than. Memory one room interesting section modern."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
