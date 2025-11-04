@@ -1,0 +1,25 @@
+{
+    "name": "Michael Vega",
+    "age": 93,
+    "address": {
+        "street": "Jimenez Square",
+        "city": "New Lauraville",
+        "state": "North Carolina",
+        "zip": "18981"
+    },
+    "contact": {
+        "phone": "756.538.4212x58557",
+        "servicePhone": "800943332"
+    },
+    "birthday": "1932-17-05",
+    "ip": "29.236.142.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Smile play itself though else receive. Participant more home garden.\nAgree figure forget out. Reveal region see.\nThen government picture agree artist. Indicate when religious they hold itself.",
+        "bio": "Start product ask upon pretty off. Staff rest mention high air amount always. Room ground practice identify rock will wife military."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
