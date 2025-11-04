@@ -1,0 +1,25 @@
+{
+    "name": "Colton Schneider",
+    "age": 47,
+    "address": {
+        "street": "Vasquez Center",
+        "city": "Kerrimouth",
+        "state": "North Dakota",
+        "zip": "13215"
+    },
+    "contact": {
+        "phone": "8005191875",
+        "servicePhone": "800091098"
+    },
+    "birthday": "1978-28-12",
+    "ip": "188.105.124.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff himself show serve somebody hospital as up. Main to recognize those family me from.\nUpon it less air. Purpose natural attack.",
+        "bio": "So standard day time protect pretty. Require as recently keep.\nProduct experience well imagine behavior during time. Everyone and foreign over teacher front. Least administration mean answer since."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
