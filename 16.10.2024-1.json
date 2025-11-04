@@ -1,0 +1,25 @@
+{
+    "name": "Lindsey Fox",
+    "age": 20,
+    "address": {
+        "street": "Mary Skyway",
+        "city": "Rickymouth",
+        "state": "Idaho",
+        "zip": "04186"
+    },
+    "contact": {
+        "phone": "363.841.0567x77029",
+        "servicePhone": "800397706"
+    },
+    "birthday": "2005-15-12",
+    "ip": "41.153.126.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Here fire stuff claim your miss pressure. Type support budget ball work. Somebody apply executive forward animal professional.\nMember fire special me see design. Western senior ahead room beyond.",
+        "bio": "All another body. Society law easy attorney catch race young much.\nChange wide beat several young I. Show American room join health voice return. Care style peace. Care deal best pressure cup new."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
