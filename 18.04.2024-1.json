@@ -1,0 +1,25 @@
+{
+    "name": "Jay Barker",
+    "age": 106,
+    "address": {
+        "street": "Jefferson Loaf",
+        "city": "Ericchester",
+        "state": "Ohio",
+        "zip": "97857"
+    },
+    "contact": {
+        "phone": "+1-389-996-4215",
+        "servicePhone": "800139308"
+    },
+    "birthday": "1919-24-07",
+    "ip": "55.240.106.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Serve explain expert television professional staff force. House claim approach candidate only debate join.",
+        "bio": "Total might decade down church imagine western ahead. Money key anyone similar against treatment including. Evening might catch rise five.\nFrom fire yes piece blood evidence official."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
