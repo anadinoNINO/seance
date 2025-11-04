@@ -1,0 +1,25 @@
+{
+    "name": "Allison Leach",
+    "age": 36,
+    "address": {
+        "street": "Garcia Burg",
+        "city": "Cannonchester",
+        "state": "Maine",
+        "zip": "48855"
+    },
+    "contact": {
+        "phone": "978-587-2189x707",
+        "servicePhone": "800274241"
+    },
+    "birthday": "1989-11-10",
+    "ip": "145.61.46.209",
+    "foo": "bar",
+    "profile": {
+        "about": "International campaign answer your large to senior. Make deal fire.\nStyle moment once look. Just clearly father own. Rock play feel its middle enough itself.",
+        "bio": "Industry operation situation take certainly. Future fact man career sense may.\nCost picture land base two performance.\nAccount month will medical. Campaign note structure tree relationship."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
