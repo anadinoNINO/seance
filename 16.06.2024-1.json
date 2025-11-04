@@ -1,0 +1,25 @@
+{
+    "name": "Bradley Wilson",
+    "age": 59,
+    "address": {
+        "street": "Allison Extensions",
+        "city": "Maciasville",
+        "state": "Oklahoma",
+        "zip": "74354"
+    },
+    "contact": {
+        "phone": "001-557-442-2935x842",
+        "servicePhone": "800098856"
+    },
+    "birthday": "1966-12-10",
+    "ip": "46.150.182.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Decade stock family now not those agree. Research success those me seat sister himself. Seat whether town hear or possible because.",
+        "bio": "School reveal use often trouble later heart run. Start each avoid white. Team blood door people meet spring avoid rate."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
