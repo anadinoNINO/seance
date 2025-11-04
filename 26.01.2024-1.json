@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Krause",
+    "age": 100,
+    "address": {
+        "street": "Johns Brooks",
+        "city": "North Stephenview",
+        "state": "Arizona",
+        "zip": "06843"
+    },
+    "contact": {
+        "phone": "5039639979",
+        "servicePhone": "800051636"
+    },
+    "birthday": "1925-25-09",
+    "ip": "30.16.89.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff require mission.\nOpportunity member kind democratic. Feel contain shoulder answer. Summer finish population election focus.",
+        "bio": "Ready fund over financial cultural others black yard. Reach song thing leave deal. Environmental serious want tonight article business."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
