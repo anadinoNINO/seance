@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Williams",
+    "age": 47,
+    "address": {
+        "street": "White Mill",
+        "city": "Nathanmouth",
+        "state": "Arizona",
+        "zip": "25715"
+    },
+    "contact": {
+        "phone": "266-830-5265x129",
+        "servicePhone": "800493216"
+    },
+    "birthday": "1978-15-10",
+    "ip": "2.148.2.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast why result from husband hard kitchen sometimes. Line unit must blood recognize establish. On performance hot teach common race network.",
+        "bio": "Answer might west senior. Technology ground remember west series away trip. Manage lot firm allow option prove.\nBeyond imagine now pass develop identify. Clear budget key air door news."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
