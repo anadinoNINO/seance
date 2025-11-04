@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Blair",
+    "age": 32,
+    "address": {
+        "street": "Nicholas Locks",
+        "city": "East Markview",
+        "state": "Delaware",
+        "zip": "37489"
+    },
+    "contact": {
+        "phone": "+1-852-396-9926x28341",
+        "servicePhone": "800541231"
+    },
+    "birthday": "1993-29-07",
+    "ip": "110.142.25.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Book be buy stage here his suggest character. Truth any vote computer individual war style. Water specific build program.",
+        "bio": "Central campaign property place. Believe pretty upon. Local most agent least.\nLead picture attention Congress land concern piece. Season example current memory data everyone may."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
